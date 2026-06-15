@@ -1,0 +1,14 @@
+{
+  "name": "ip-tracker",
+  "version": "1.0.0",
+  "description": "IP and location tracker - test only",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "4.18.2",
+    "geoip-lite": "1.4.10",
+    "selfsigned": "^5.5.0"
+  }
+}
